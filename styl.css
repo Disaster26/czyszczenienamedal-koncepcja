@@ -18,8 +18,8 @@ p{margin:0 0 14px}
 .skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 12px}
 /* motyw: czysty pas, jaki zostawia dysza ekstraktora */
 .pas{position:relative;white-space:nowrap;z-index:0}
-.pas::before{content:"";position:absolute;left:-.12em;right:-.12em;bottom:.04em;height:.36em;background:var(--cyan);z-index:-1;border-radius:2px}
-.cz .pas::before,.hero .pas::before{bottom:-.24em;height:.12em;background:var(--cyan)}
+.pas{display:inline-block;padding-bottom:.22em}
+.pas::before{content:"";position:absolute;left:0;right:0;bottom:0;height:.1em;min-height:3px;background:var(--cyan);z-index:-1;border-radius:2px}
 /* przyciski */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;font:700 19px/1 BC,"Arial Narrow",Arial,sans-serif;letter-spacing:.01em;text-decoration:none;border-radius:6px;border:2px solid transparent;transition:background .2s,color .2s,border-color .2s;cursor:pointer}
 .btn svg{width:20px;height:20px;flex:none}
