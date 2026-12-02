@@ -307,3 +307,70 @@ textarea{min-height:110px;resize:vertical}
  .etap{padding-right:0}
 }
 @media (max-width:1180px){.menu.otw{max-height:calc(100svh - var(--hh));overflow-y:auto}}
+
+/* rozbudowa 02.12: nowe podstrony */
+.menu{gap:20px}
+.uslugi.u3{grid-template-columns:repeat(3,1fr)}
+.us.plan h3{color:var(--ink)}
+.wkrotce{color:var(--mut)!important}
+.slot{margin:0;border:2px dashed #B9C6CF;border-radius:10px;background:var(--sz);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
+.sz .slot{background:#fff}
+.slot div{display:flex;flex-direction:column;gap:6px;max-width:260px}
+.slot b{font:700 21px/1.1 BC,"Arial Narrow",Arial,sans-serif;color:var(--ink)}
+.slot span{font-size:14.5px;color:var(--mut)}
+.slot div::before{content:"";display:block;width:12px;height:12px;margin:0 auto 6px;border-radius:50%;background:var(--cyan);box-shadow:9px -7px 0 -3px var(--cyan)}
+.karty-kraj{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.kraj h3{padding:0 0 12px;margin:0 0 14px;border-bottom:6px solid var(--cyan)}
+.zdj.z2{grid-template-columns:1fr 1fr}
+.certy{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:start}
+.certy figure{margin:0;background:#fff;border-radius:10px;padding:18px;border-top:6px solid var(--cyan)}
+.certy img{width:100%;max-width:300px;height:auto;margin:0 auto 14px;border:1px solid var(--line)}
+.certy figcaption{font-size:15.5px;color:var(--mut)}
+.certy figcaption b{display:block;color:var(--ink);font:700 22px/1.15 BC,"Arial Narrow",Arial,sans-serif;margin-bottom:6px}
+.certy .slot{aspect-ratio:auto;min-height:100%;border-top-width:2px}
+.miasta.linki li{padding:0;border:0;background:none}
+.miasta.linki a{display:block;border:2px solid var(--ink);border-radius:30px;padding:7px 16px;text-decoration:none;color:var(--ink);transition:background .2s,color .2s}
+.obszar .miasta.linki li:first-child a,.miasta.linki a:hover{background:var(--ink);color:#fff}
+.miasta-karty{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.miasta-karty a{display:flex;flex-direction:column;gap:4px;height:100%;text-decoration:none;background:#fff;border:1px solid var(--line);border-top:6px solid var(--cyan);border-radius:10px;padding:24px;transition:box-shadow .2s,transform .2s}
+.miasta-karty a:hover{box-shadow:0 12px 30px rgba(8,20,30,.12);transform:translateY(-2px)}
+.miasta-karty b{font:700 30px/1.05 BC,"Arial Narrow",Arial,sans-serif;color:var(--ink)}
+.miasta-karty span{font-weight:600;color:var(--nieb)}
+.miasta-karty small{font-size:15px;color:var(--mut)}
+.us-lista{list-style:none;margin:0;padding:0}
+.us-lista a{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:16px}
+.us-lista li:last-child a{border-bottom:0}
+.us-lista b{font-weight:600;color:var(--nieb)}
+.us-lista span{font-weight:600;color:var(--ink);white-space:nowrap}
+.us-lista a:hover b{text-decoration:underline}
+.art{max-width:760px}
+.art-lead{font-size:20px;color:var(--ink)}
+.art h2{font-size:clamp(30px,3.4vw,40px);margin:40px 0 16px}
+.art ol{padding-left:22px}
+.art li{margin-bottom:12px}
+.art a{color:var(--nieb);font-weight:600}
+.art details{margin:0}
+.stopka .wrap{grid-template-columns:1.3fr 1fr 1fr 1fr 1.2fr}
+@media (max-width:1180px){
+ .uslugi.u3{grid-template-columns:repeat(2,1fr)}
+ .karty-kraj{grid-template-columns:1fr 1fr}
+ .miasta-karty{grid-template-columns:1fr 1fr}
+ .stopka .wrap{grid-template-columns:1fr 1fr 1fr}
+ .stopka .wrap>div:first-child{grid-column:1/-1}
+}
+@media (max-width:900px){
+ .certy{grid-template-columns:1fr 1fr}
+ .stopka .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:759px){
+ .uslugi.u3,.miasta-karty,.certy{grid-template-columns:1fr}
+ .karty-kraj{grid-template-columns:1fr 1fr;gap:14px}
+ .kraj h3{font-size:21px}
+ .slot{padding:12px}
+ .slot b{font-size:18px}
+ .zdj.z2{grid-template-columns:1fr}
+ .art-lead{font-size:18px}
+}
+@media (max-width:759px){.ph .lead{margin-bottom:26px}.hero .lead{margin-bottom:24px}}
+@media (max-width:759px) and (max-height:700px){.hero .lead{margin-bottom:24px}}
+@media (max-width:900px){.zdj .slot:nth-child(3):last-child{grid-column:1/-1;aspect-ratio:auto;min-height:140px}}
