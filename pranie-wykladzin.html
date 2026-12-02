@@ -152,5 +152,14 @@
  if(f)f.addEventListener('submit',function(e){e.preventDefault();document.getElementById('info').textContent='To wersja pokazowa, formularz jeszcze nie wysyła wiadomości. Prosimy o kontakt telefoniczny lub przez WhatsApp.'});
 })();
 </script>
+<script>
+(function(){
+ var p=document.querySelector('.pasek');if(!p)return;
+ var c=document.querySelector('.hero .cta, .ph .cta');
+ function ust(v){p.classList.toggle('on',v)}
+ if(c&&'IntersectionObserver' in window){new IntersectionObserver(function(e){ust(!e[0].isIntersecting&&e[0].boundingClientRect.top<0)}).observe(c)}
+ else{var f=function(){ust(window.scrollY>window.innerHeight)};window.addEventListener('scroll',f,{passive:true});f()}
+})();
+</script>
 </body>
 </html>

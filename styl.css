@@ -401,3 +401,11 @@ textarea{min-height:110px;resize:vertical}
  .ph:not(.bez) h1{font-size:clamp(30px,8.6vw,40px)}
  .ph:not(.bez) .lead{font-size:15.5px;line-height:1.5;margin:12px 0 24px}
 }
+
+/* pasek po przewinieciu za przyciski hero (02.12) */
+@media (max-width:759px){
+ .pasek{transform:translateY(100%);visibility:hidden;transition:transform .3s ease,visibility 0s .3s}
+ .pasek.on{transform:none;visibility:visible;transition:transform .3s ease,visibility 0s}
+ .hero,.ph:not(.bez){min-height:100svh}
+}
+@media (prefers-reduced-motion:reduce){.pasek{transition:none}}
