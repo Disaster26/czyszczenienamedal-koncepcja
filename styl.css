@@ -374,3 +374,30 @@ textarea{min-height:110px;resize:vertical}
 @media (max-width:759px){.ph .lead{margin-bottom:26px}.hero .lead{margin-bottom:24px}}
 @media (max-width:759px) and (max-height:700px){.hero .lead{margin-bottom:24px}}
 @media (max-width:900px){.zdj .slot:nth-child(3):last-child{grid-column:1/-1;aspect-ratio:auto;min-height:140px}}
+
+/* telefon: zdjecie na caly pierwszy ekran, tekst na dole na gradiencie (02.12) */
+.hero-pod{display:none}
+@media (max-width:759px){
+ .hero{min-height:calc(100svh - 64px);align-items:flex-end}
+ .hero picture{inset:0 0 auto 0;height:72%}
+ .hero picture img{object-position:50% 100%}
+ .hero::after{background:linear-gradient(180deg,rgba(8,20,30,.6) 0,rgba(8,20,30,0) 96px,rgba(8,20,30,0) 34%,rgba(8,20,30,.82) 56%,#0B1A24 72%)}
+ .hero .wrap{padding:calc(var(--hh) + 20px) 0 20px}
+ .hero h1{font-size:clamp(28px,8.2vw,38px);line-height:1.02}
+ .hero h1 small{font-size:16.5px;margin-top:10px}
+ .hero .lead,.hero .fakty{display:none}
+ .hero .cta{margin-top:24px;gap:10px}
+ .hero .btn,.ph .btn{min-height:50px}
+ .hero-pod{display:block;background:var(--noc);color:#E6EEF3;padding:4px 0 34px;font-size:16.5px}
+ .hero-pod p{margin:0}
+ .hero-pod .fakty{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 0;padding:0;list-style:none;font-weight:600;font-size:14.5px;color:#fff}
+ .ph:not(.bez){min-height:calc(100svh - 64px);display:flex;align-items:flex-end;padding:calc(var(--hh) + 20px) 0 20px}
+ .ph:not(.bez) .wrap{display:block}
+ .ph:not(.bez) .wrap>div{position:relative;z-index:2}
+ .ph:not(.bez) .okr{display:none}
+ .ph:not(.bez) figure{position:absolute;inset:0 0 auto 0;height:70%;max-width:none!important;width:100%;border-radius:0;margin:0;z-index:0}
+ .ph:not(.bez) figure img{width:100%!important;height:100%!important;max-height:none!important;object-fit:cover}
+ .ph:not(.bez) figure::after{inset:0;height:auto;background:linear-gradient(180deg,rgba(8,20,30,.6) 0,rgba(8,20,30,0) 96px,rgba(8,20,30,0) 34%,rgba(8,20,30,.82) 62%,#0B1A24 100%)}
+ .ph:not(.bez) h1{font-size:clamp(30px,8.6vw,40px)}
+ .ph:not(.bez) .lead{font-size:15.5px;line-height:1.5;margin:12px 0 24px}
+}
